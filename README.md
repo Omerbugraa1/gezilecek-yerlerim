@@ -2,6 +2,9 @@
 
 Türkiye'nin doğal, tarihi ve kültürel güzelliklerini keşfetmek ve kişisel bir gezi listesi oluşturmak için geliştirilmiş bir web uygulamasıdır. Gezilmek istenen yerler kaydedilebilir, seyahat notları düzenlenebilir ve ziyaret durumu takip edilebilir.
 
+**Canlı site:** [gezilecek-yerlerim.netlify.app](https://gezilecek-yerlerim.netlify.app)  
+**GitHub deposu:** [Omerbugraa1/gezilecek-yerlerim](https://github.com/Omerbugraa1/gezilecek-yerlerim)
+
 ## Özellikler
 
 - Ana Sayfa, Keşfet ve Gezi Listem ekranları.
@@ -98,8 +101,6 @@ Kayıtlar uygulama açılırken okunur; ekleme, düzenleme ve silme işlemlerind
 Destinasyon fotoğrafları `public/images/<destinasyon>/` altında bulunur. Her destinasyonda `<destinasyon>-1.jpg` ile `<destinasyon>-4.jpg` arasında dört fotoğraf kullanılır. Görsel yolları `src/data/recommendedPlaces.js` içinde tanımlanır.
 
 128 fotoğrafın özgün Wikimedia Commons kaynak bağlantıları, fotoğrafçıları, lisansları ve uygulanan görsel işlemler [Görsel Kaynakları](public/gorsel-kaynaklari.txt) dosyasında belirtilmiştir. Bu dosyaya uygulamanın footer alanından da ulaşılabilir. Görseller yeniden kullanılırken ilgili fotoğrafın lisans koşulları ve atıf bilgileri korunmalıdır.
-
-GitHub deposu: [Omerbugraa1/gezilecek-yerlerim](https://github.com/Omerbugraa1/gezilecek-yerlerim). Netlify yayını henüz yapılmadığından canlı site bağlantısı bulunmamaktadır.
 
 
 ## Ekran görüntüleri
