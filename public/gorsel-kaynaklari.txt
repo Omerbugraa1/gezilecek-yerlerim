@@ -1,0 +1,1039 @@
+﻿GEZİLECEK YERLERİM – GÖRSEL KAYNAKLARI
+============================================================
+Tüm görseller Wikimedia Commons'tan alınmış GERÇEK fotoğraflardır.
+Yapay zekâ ile üretilmiş görsel YOKTUR (AI: Hayır – 128/128).
+Lisans türleri: CC0, Kamu malı (Public domain), CC BY 2.0/3.0/4.0, CC BY-SA 2.0/3.0/4.0.
+NC (ticari olmayan) veya ND (türev yasak) lisanslı hiçbir görsel kullanılmamıştır.
+
+Yapılan değişiklik (tüm görseller için): ortadan 16:9 kırpma, 1600x900 piksele
+yeniden boyutlandırma ve JPG olarak yeniden sıkıştırma.
+
+Kullanım notu: CC BY ve CC BY-SA görsellerde fotoğrafçı adı ve lisans belirtilmelidir
+(ör. sitede bir 'Görsel Kaynakları' sayfası veya görsel altı künye). CC BY-SA görsellerin
+değiştirilmiş hâlleri aynı lisansla (CC BY-SA) paylaşılmalıdır.
+Lisans bilgisi, görsellerin seçildiği tarihte (03.12.2026) Commons API'sinin
+extmetadata alanından okunmuştur.
+
+
+------------------------------------------------------------
+Kapadokya  (images/kapadokya/)
+------------------------------------------------------------
+Dosya       : images/kapadokya/kapadokya-1.jpg
+Orijinal    : Fairy chimneys in Cappadocia.JPG (7360x4912)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Fairy_chimneys_in_Cappadocia.JPG
+Fotoğrafçı  : Wolfgang Moroder
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/kapadokya/kapadokya-2.jpg
+Orijinal    : Fairy chimneys in Cappadocia - panoramio.jpg (4000x3000)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Fairy_chimneys_in_Cappadocia_-_panoramio.jpg
+Fotoğrafçı  : belemita@gmail.com
+Lisans      : CC BY 3.0  <https://creativecommons.org/licenses/by/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/kapadokya/kapadokya-3.jpg
+Orijinal    : Cappadocia Goreme hike red valley fairy chimneys caves2.jpg (4240x2832)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Cappadocia_Goreme_hike_red_valley_fairy_chimneys_caves2.jpg
+Fotoğrafçı  : Aquinoxmedia
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/kapadokya/kapadokya-4.jpg
+Orijinal    : Cappadocia Goreme red valley fairy chimneys badlands tele9.jpg (4240x2832)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Cappadocia_Goreme_red_valley_fairy_chimneys_badlands_tele9.jpg
+Fotoğrafçı  : Aquinoxmedia
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Pamukkale  (images/pamukkale/)
+------------------------------------------------------------
+Dosya       : images/pamukkale/pamukkale-1.jpg
+Orijinal    : The travertines of Pamukkale 3.jpg (2048x1536)
+Kaynak      : https://commons.wikimedia.org/wiki/File:The_travertines_of_Pamukkale_3.jpg
+Fotoğrafçı  : Slyronit
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/pamukkale/pamukkale-2.jpg
+Orijinal    : Pamukkale Travertines - 2014.10 - panoramio.jpg (4514x3385)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Pamukkale_Travertines_-_2014.10_-_panoramio.jpg
+Fotoğrafçı  : rheins
+Lisans      : CC BY 3.0  <https://creativecommons.org/licenses/by/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/pamukkale/pamukkale-3.jpg
+Orijinal    : The Travertine terraces of Pamukkale.jpg (2048x1536)
+Kaynak      : https://commons.wikimedia.org/wiki/File:The_Travertine_terraces_of_Pamukkale.jpg
+Fotoğrafçı  : Slyronit
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/pamukkale/pamukkale-4.jpg
+Orijinal    : Travertine terraces - Pamukkale, Denizli Province, Turkey - October 6, 2025.jpg (9392x6262)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Travertine_terraces_-_Pamukkale,_Denizli_Province,_Turkey_-_October_6,_2025.jpg
+Fotoğrafçı  : Giorgio Galeotti
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Efes Antik Kenti  (images/efes/)
+------------------------------------------------------------
+Dosya       : images/efes/efes-1.jpg
+Orijinal    : Ephesus - Celsus Library.jpg (4280x2951)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ephesus_-_Celsus_Library.jpg
+Fotoğrafçı  : Bernard Gagnon
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/efes/efes-2.jpg
+Orijinal    : Celsus Library, Ephesus.jpg (3861x2574)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Celsus_Library,_Ephesus.jpg
+Fotoğrafçı  : Austrian Archaeological Institute
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/efes/efes-3.jpg
+Orijinal    : Decoration of the Celsus library in Ephesus-2.jpg (4032x1908)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Decoration_of_the_Celsus_library_in_Ephesus-2.jpg
+Fotoğrafçı  : Yair Haklai
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/efes/efes-4.jpg
+Orijinal    : Ephesus Great Theatre seats in 2011 3817.jpg (4256x2832)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ephesus_Great_Theatre_seats_in_2011_3817.jpg
+Fotoğrafçı  : Dosseman
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Uzungöl  (images/uzungol/)
+------------------------------------------------------------
+Dosya       : images/uzungol/uzungol-1.jpg
+Orijinal    : Uzungöl lake and town.jpg (3456x2304)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Uzung%C3%B6l_lake_and_town.jpg
+Fotoğrafçı  : İhsan Deniz Kılıçoğlu
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/uzungol/uzungol-2.jpg
+Orijinal    : Uzungöl 06.jpg (4032x3024)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Uzung%C3%B6l_06.jpg
+Fotoğrafçı  : BSRF
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/uzungol/uzungol-3.jpg
+Orijinal    : Uzungöl 05.jpg (4032x3024)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Uzung%C3%B6l_05.jpg
+Fotoğrafçı  : BSRF
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/uzungol/uzungol-4.jpg
+Orijinal    : Uzungöl Trabzon.jpg (3920x2204)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Uzung%C3%B6l_Trabzon.jpg
+Fotoğrafçı  : Marina Sydorenko
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Ölüdeniz  (images/oludeniz/)
+------------------------------------------------------------
+Dosya       : images/oludeniz/oludeniz-1.jpg
+Orijinal    : Ölüdeniz lagoon.jpg (4752x3168)
+Kaynak      : https://commons.wikimedia.org/wiki/File:%C3%96l%C3%BCdeniz_lagoon.jpg
+Fotoğrafçı  : Hsuparneeuq
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/oludeniz/oludeniz-2.jpg
+Orijinal    : Oludeniz.jpg (2000x1500)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Oludeniz.jpg
+Fotoğrafçı  : Dan Taylor
+Lisans      : CC BY 2.0  <https://creativecommons.org/licenses/by/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/oludeniz/oludeniz-3.jpg
+Orijinal    : Paragliding over the Blue Lagoon in Ölüdeniz, Turkey (49070937152).jpg (5895x3941)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Paragliding_over_the_Blue_Lagoon_in_%C3%96l%C3%BCdeniz,_Turkey_(49070937152).jpg
+Fotoğrafçı  : dronepicr
+Lisans      : CC BY 2.0  <https://creativecommons.org/licenses/by/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/oludeniz/oludeniz-4.jpg
+Orijinal    : Swimming area in the Blue Lagoon in Ölüdeniz, Turkey (49070949277).jpg (6240x4160)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Swimming_area_in_the_Blue_Lagoon_in_%C3%96l%C3%BCdeniz,_Turkey_(49070949277).jpg
+Fotoğrafçı  : dronepicr
+Lisans      : CC BY 2.0  <https://creativecommons.org/licenses/by/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Nemrut Dağı  (images/nemrut/)
+------------------------------------------------------------
+Dosya       : images/nemrut/nemrut-1.jpg
+Orijinal    : APOLLON NEMRUT MOUNTAIN.jpg (3840x2673)
+Kaynak      : https://commons.wikimedia.org/wiki/File:APOLLON_NEMRUT_MOUNTAIN.jpg
+Fotoğrafçı  : Mkrc85
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/nemrut/nemrut-2.jpg
+Orijinal    : Mount Nemrut (1).JPG (3648x2736)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Mount_Nemrut_(1).JPG
+Fotoğrafçı  : Zhengan
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/nemrut/nemrut-3.jpg
+Orijinal    : Nemrut Enthroned statues on east terrace in 2006 1464.jpg (4155x2770)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Nemrut_Enthroned_statues_on_east_terrace_in_2006_1464.jpg
+Fotoğrafçı  : Dosseman
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/nemrut/nemrut-4.jpg
+Orijinal    : Nemrut Enthroned statues on east terrace in 2006 1474.jpg (4288x2848)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Nemrut_Enthroned_statues_on_east_terrace_in_2006_1474.jpg
+Fotoğrafçı  : Dosseman
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Göbeklitepe  (images/gobeklitepe/)
+------------------------------------------------------------
+Dosya       : images/gobeklitepe/gobeklitepe-1.jpg
+Orijinal    : Göbekli Tepe, Urfa.jpg (4288x2848)
+Kaynak      : https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe,_Urfa.jpg
+Fotoğrafçı  : Teomancimit
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/gobeklitepe/gobeklitepe-2.jpg
+Orijinal    : Göbekli Tepe (1).jpg (4000x3000)
+Kaynak      : https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe_(1).jpg
+Fotoğrafçı  : Radosław Botev
+Lisans      : CC BY 3.0 pl  <https://creativecommons.org/licenses/by/3.0/pl/deed.en>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/gobeklitepe/gobeklitepe-3.jpg
+Orijinal    : Göbekli Tepe (2).jpg (4000x3000)
+Kaynak      : https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe_(2).jpg
+Fotoğrafçı  : Radosław Botev
+Lisans      : CC BY 3.0 pl  <https://creativecommons.org/licenses/by/3.0/pl/deed.en>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/gobeklitepe/gobeklitepe-4.jpg
+Orijinal    : Göbekli Tepe - landscape.jpg (4000x3000)
+Kaynak      : https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe_-_landscape.jpg
+Fotoğrafçı  : Radosław Botev
+Lisans      : CC BY 3.0 pl  <https://creativecommons.org/licenses/by/3.0/pl/deed.en>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Safranbolu  (images/safranbolu/)
+------------------------------------------------------------
+Dosya       : images/safranbolu/safranbolu-1.jpg
+Orijinal    : Safranbolu Evleri 2014-8.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Safranbolu_Evleri_2014-8.jpg
+Fotoğrafçı  : Hamdigumus
+Lisans      : CC0  <http://creativecommons.org/publicdomain/zero/1.0/deed.en>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/safranbolu/safranbolu-2.jpg
+Orijinal    : Safranbolu Evleri 2014-17.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Safranbolu_Evleri_2014-17.jpg
+Fotoğrafçı  : Hamdigumus
+Lisans      : CC0  <http://creativecommons.org/publicdomain/zero/1.0/deed.en>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/safranbolu/safranbolu-3.jpg
+Orijinal    : Safranbolu Evleri 2014-16.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Safranbolu_Evleri_2014-16.jpg
+Fotoğrafçı  : Hamdigumus
+Lisans      : CC0  <http://creativecommons.org/publicdomain/zero/1.0/deed.en>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/safranbolu/safranbolu-4.jpg
+Orijinal    : Yörük Evi, Safranbolu 2014-1.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Y%C3%B6r%C3%BCk_Evi,_Safranbolu_2014-1.jpg
+Fotoğrafçı  : Hamdigumus
+Lisans      : CC0  <http://creativecommons.org/publicdomain/zero/1.0/deed.en>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Ayasofya  (images/ayasofya/)
+------------------------------------------------------------
+Dosya       : images/ayasofya/ayasofya-1.jpg
+Orijinal    : Hagia Sophia Mars 2013.jpg (5514x3681)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg
+Fotoğrafçı  : Arild Vågen
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/ayasofya/ayasofya-2.jpg
+Orijinal    : Istanbul Hagia Sophia IMG 8615 2050.jpg (3016x2050)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Istanbul_Hagia_Sophia_IMG_8615_2050.jpg
+Fotoğrafçı  : Alexxx1979
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/ayasofya/ayasofya-3.jpg
+Orijinal    : Deesis mosaic Hagia Sophia 2.jpg (5999x3075)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Deesis_mosaic_Hagia_Sophia_2.jpg
+Fotoğrafçı  : Till Niermann
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/ayasofya/ayasofya-4.jpg
+Orijinal    : Central nave - Hagia Sophia (8291196158).jpg (4288x2848)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Central_nave_-_Hagia_Sophia_(8291196158).jpg
+Fotoğrafçı  : Jorge Láscar from Australia
+Lisans      : CC BY 2.0  <https://creativecommons.org/licenses/by/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Galata Kulesi  (images/galata/)
+------------------------------------------------------------
+Dosya       : images/galata/galata-1.jpg
+Orijinal    : Istanbul Galata Tower IMG 8211 1920.jpg (2924x1920)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Istanbul_Galata_Tower_IMG_8211_1920.jpg
+Fotoğrafçı  : Alexxx1979
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/galata/galata-2.jpg
+Orijinal    : Galata Kulesi-İstanbul.jpg (4752x3168)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Galata_Kulesi-%C4%B0stanbul.jpg
+Fotoğrafçı  : Mehmet Yıkılmazsoy
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/galata/galata-3.jpg
+Orijinal    : Galata Tower - برج غلطة - Tour de Galata - Galata Kulesi photo1.jpg (2592x1728)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Galata_Tower_-_%D8%A8%D8%B1%D8%AC_%D8%BA%D9%84%D8%B7%D8%A9_-_Tour_de_Galata_-_Galata_Kulesi_photo1.jpg
+Fotoğrafçı  : Sami Mlouhi
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/galata/galata-4.jpg
+Orijinal    : Galata Kulesi 2026.jpg (4032x3024)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Galata_Kulesi_2026.jpg
+Fotoğrafçı  : Chromehoney
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Topkapı Sarayı  (images/topkapi/)
+------------------------------------------------------------
+Dosya       : images/topkapi/topkapi-1.jpg
+Orijinal    : Topkapı - 01.jpg (3635x1817)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Topkap%C4%B1_-_01.jpg
+Fotoğrafçı  : Carlos Delgado
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/topkapi/topkapi-2.jpg
+Orijinal    : Grand Kiosk of Topkapı Palace in Istanbul, Turkey 002.jpg (4011x2606)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Grand_Kiosk_of_Topkap%C4%B1_Palace_in_Istanbul,_Turkey_002.jpg
+Fotoğrafçı  : Moonik
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/topkapi/topkapi-3.jpg
+Orijinal    : Apartments of the Queen Mother (Topkapı Palace).jpg (5472x3648)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Apartments_of_the_Queen_Mother_(Topkap%C4%B1_Palace).jpg
+Fotoğrafçı  : Joseolgon
+Lisans      : CC BY 4.0  <https://creativecommons.org/licenses/by/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/topkapi/topkapi-4.jpg
+Orijinal    : Gate of Salutation.jpg (5472x3648)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Gate_of_Salutation.jpg
+Fotoğrafçı  : Joseolgon
+Lisans      : CC BY 4.0  <https://creativecommons.org/licenses/by/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Uludağ  (images/uludag/)
+------------------------------------------------------------
+Dosya       : images/uludag/uludag-1.jpg
+Orijinal    : Uludag.JPG (2800x1867)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Uludag.JPG
+Fotoğrafçı  : Julian Nyča
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/uludag/uludag-2.jpg
+Orijinal    : Uludağ,2018.jpg (4608x3072)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Uluda%C4%9F,2018.jpg
+Fotoğrafçı  : Duyguceltikli
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/uludag/uludag-3.jpg
+Orijinal    : Uludağ - Olympos Misios.jpg (5616x3744)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Uluda%C4%9F_-_Olympos_Misios.jpg
+Fotoğrafçı  : Kartal Arikan
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/uludag/uludag-4.jpg
+Orijinal    : Uludağ from plane.jpg (2974x1732)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Uluda%C4%9F_from_plane.jpg
+Fotoğrafçı  : GrandEscogriffe
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Alaçatı  (images/alacati/)
+------------------------------------------------------------
+Dosya       : images/alacati/alacati-1.jpg
+Orijinal    : Alaçatı Yel Değirmeni 4.jpg (8192x6144)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ala%C3%A7at%C4%B1_Yel_De%C4%9Firmeni_4.jpg
+Fotoğrafçı  : Satirdan kahraman
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/alacati/alacati-2.jpg
+Orijinal    : Alaçatı manzara 01.jpg (4032x3024)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ala%C3%A7at%C4%B1_manzara_01.jpg
+Fotoğrafçı  : Justinianus
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/alacati/alacati-3.jpg
+Orijinal    : Alaçatı manzara 03.jpg (4032x3024)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ala%C3%A7at%C4%B1_manzara_03.jpg
+Fotoğrafçı  : Justinianus
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/alacati/alacati-4.jpg
+Orijinal    : Alaçatı sokak 04.jpg (4032x3024)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ala%C3%A7at%C4%B1_sokak_04.jpg
+Fotoğrafçı  : Justinianus
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Şirince  (images/sirince/)
+------------------------------------------------------------
+Dosya       : images/sirince/sirince-1.jpg
+Orijinal    : View of Sirince from the church.jpg (3413x2560)
+Kaynak      : https://commons.wikimedia.org/wiki/File:View_of_Sirince_from_the_church.jpg
+Fotoğrafçı  : Lastradadeisogni
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/sirince/sirince-2.jpg
+Orijinal    : Şirince (12092024).jpg (5712x4284)
+Kaynak      : https://commons.wikimedia.org/wiki/File:%C5%9Eirince_(12092024).jpg
+Fotoğrafçı  : Kadı
+Lisans      : CC BY 4.0  <https://creativecommons.org/licenses/by/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/sirince/sirince-3.jpg
+Orijinal    : Aziz Demetrius Kilisesi, Şirince 03.jpg (5712x4284)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Aziz_Demetrius_Kilisesi,_%C5%9Eirince_03.jpg
+Fotoğrafçı  : Kadı
+Lisans      : CC BY 4.0  <https://creativecommons.org/licenses/by/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/sirince/sirince-4.jpg
+Orijinal    : İzmir - Şirince.jpg (4032x3024)
+Kaynak      : https://commons.wikimedia.org/wiki/File:%C4%B0zmir_-_%C5%9Eirince.jpg
+Fotoğrafçı  : Blacksk1912
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Bodrum Kalesi  (images/bodrum/)
+------------------------------------------------------------
+Dosya       : images/bodrum/bodrum-1.jpg
+Orijinal    : Bodrum Castle (2017).jpg (4920x2964)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Bodrum_Castle_(2017).jpg
+Fotoğrafçı  : Serhio Magpie
+Lisans      : CC BY 4.0  <https://creativecommons.org/licenses/by/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/bodrum/bodrum-2.jpg
+Orijinal    : TurkeyBodrumCastle.jpg (2793x2064)
+Kaynak      : https://commons.wikimedia.org/wiki/File:TurkeyBodrumCastle.jpg
+Fotoğrafçı  : Horvat
+Lisans      : Public domain
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/bodrum/bodrum-3.jpg
+Orijinal    : Bodrum Castle 4.JPG (3572x2453)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Bodrum_Castle_4.JPG
+Fotoğrafçı  : Ad Meskens
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/bodrum/bodrum-4.jpg
+Orijinal    : Bodrum Castle 6.JPG (3993x2195)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Bodrum_Castle_6.JPG
+Fotoğrafçı  : Ad Meskens
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Kuşadası  (images/kusadasi/)
+------------------------------------------------------------
+Dosya       : images/kusadasi/kusadasi-1.jpg
+Orijinal    : Kuşadası Shoreline.jpg (3648x2048)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ku%C5%9Fadas%C4%B1_Shoreline.jpg
+Fotoğrafçı  : Slyronit
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/kusadasi/kusadasi-2.jpg
+Orijinal    : Kuşadası Overlook.jpg (4608x2434)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ku%C5%9Fadas%C4%B1_Overlook.jpg
+Fotoğrafçı  : jpitha
+Lisans      : CC BY-SA 2.0  <https://creativecommons.org/licenses/by-sa/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/kusadasi/kusadasi-3.jpg
+Orijinal    : Kusadasi Shoreline at Dusk 2.jpg (3648x2048)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Kusadasi_Shoreline_at_Dusk_2.jpg
+Fotoğrafçı  : Slyronit
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/kusadasi/kusadasi-4.jpg
+Orijinal    : Atatürk Hill Viewed from the North, Kuşadası, Türkiye.jpg (5883x2916)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk_Hill_Viewed_from_the_North,_Ku%C5%9Fadas%C4%B1,_T%C3%BCrkiye.jpg
+Fotoğrafçı  : Julian Lupyan
+Lisans      : CC0  <http://creativecommons.org/publicdomain/zero/1.0/deed.en>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Düden Şelalesi  (images/duden/)
+------------------------------------------------------------
+Dosya       : images/duden/duden-1.jpg
+Orijinal    : Antalya, Turkey March 2022 - Düden Park - Lower Düden Waterfalls.jpg (3693x2670)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Antalya,_Turkey_March_2022_-_D%C3%BCden_Park_-_Lower_D%C3%BCden_Waterfalls.jpg
+Fotoğrafçı  : Sharon Hahn Darlin
+Lisans      : CC BY 2.0  <https://creativecommons.org/licenses/by/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/duden/duden-2.jpg
+Orijinal    : Turkey, Antalya, Düden Waterfall - panoramio - Alx R.jpg (2048x1536)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Turkey,_Antalya,_D%C3%BCden_Waterfall_-_panoramio_-_Alx_R.jpg
+Fotoğrafçı  : Alx R
+Lisans      : CC BY 3.0  <https://creativecommons.org/licenses/by/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/duden/duden-3.jpg
+Orijinal    : Lower Düden Waterfall.jpg (3606x2569)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Lower_D%C3%BCden_Waterfall.jpg
+Fotoğrafçı  : Elshad
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/duden/duden-4.jpg
+Orijinal    : Uper Düden Waterfalls 2018.jpg (3888x2592)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Uper_D%C3%BCden_Waterfalls_2018.jpg
+Fotoğrafçı  : Azerifactory
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Kaş  (images/kas/)
+------------------------------------------------------------
+Dosya       : images/kas/kas-1.jpg
+Orijinal    : Kaş Akşamüstü Manzarası.jpg (5312x2988)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ka%C5%9F_Ak%C5%9Fam%C3%BCst%C3%BC_Manzaras%C4%B1.jpg
+Fotoğrafçı  : Esginmurat
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/kas/kas-2.jpg
+Orijinal    : Kaş, Ağustos 2015 Liman'dan bir görünüm.jpg (5312x2988)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ka%C5%9F,_A%C4%9Fustos_2015_Liman%27dan_bir_g%C3%B6r%C3%BCn%C3%BCm.jpg
+Fotoğrafçı  : Esginmurat
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/kas/kas-3.jpg
+Orijinal    : Antalya - Kaş -Limanağzı.jpg (2048x1536)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Antalya_-_Ka%C5%9F_-Limana%C4%9Fz%C4%B1.jpg
+Fotoğrafçı  : Tugceeakgunn91
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/kas/kas-4.jpg
+Orijinal    : Andifli, Kaş, Antalya 01.jpg (4032x3024)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Andifli,_Ka%C5%9F,_Antalya_01.jpg
+Fotoğrafçı  : Kadı
+Lisans      : CC BY 4.0  <https://creativecommons.org/licenses/by/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Olympos  (images/olympos/)
+------------------------------------------------------------
+Dosya       : images/olympos/olympos-1.jpg
+Orijinal    : Olympos, Lycia, Turkey (9657006636).jpg (4288x3216)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Olympos,_Lycia,_Turkey_(9657006636).jpg
+Fotoğrafçı  : Carole Raddato from FRANKFURT, Germany
+Lisans      : CC BY-SA 2.0  <https://creativecommons.org/licenses/by-sa/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/olympos/olympos-2.jpg
+Orijinal    : Olympos, Lycia, Turkey (9657186752).jpg (4280x3208)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Olympos,_Lycia,_Turkey_(9657186752).jpg
+Fotoğrafçı  : Carole Raddato from FRANKFURT, Germany
+Lisans      : CC BY-SA 2.0  <https://creativecommons.org/licenses/by-sa/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/olympos/olympos-3.jpg
+Orijinal    : Olympos, Lycia, Turkey (9656989288).jpg (4288x3216)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Olympos,_Lycia,_Turkey_(9656989288).jpg
+Fotoğrafçı  : Carole Raddato from FRANKFURT, Germany
+Lisans      : CC BY-SA 2.0  <https://creativecommons.org/licenses/by-sa/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/olympos/olympos-4.jpg
+Orijinal    : Olympos, Lycia, Turkey (9657021456).jpg (4288x3216)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Olympos,_Lycia,_Turkey_(9657021456).jpg
+Fotoğrafçı  : Carole Raddato from FRANKFURT, Germany
+Lisans      : CC BY-SA 2.0  <https://creativecommons.org/licenses/by-sa/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Salda Gölü  (images/salda/)
+------------------------------------------------------------
+Dosya       : images/salda/salda-1.jpg
+Orijinal    : Salda Gölünde Muhteşem Gün Batımı.jpg (1600x1200)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Salda_G%C3%B6l%C3%BCnde_Muhte%C5%9Fem_G%C3%BCn_Bat%C4%B1m%C4%B1.jpg
+Fotoğrafçı  : Muhterem241
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/salda/salda-2.jpg
+Orijinal    : An Extraterrestrial Lake Salda.jpg (3827x2870)
+Kaynak      : https://commons.wikimedia.org/wiki/File:An_Extraterrestrial_Lake_Salda.jpg
+Fotoğrafçı  : Minefrat
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/salda/salda-3.jpg
+Orijinal    : SaldaLake7.jpg (6000x4000)
+Kaynak      : https://commons.wikimedia.org/wiki/File:SaldaLake7.jpg
+Fotoğrafçı  : Ahmet Emre Öz
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/salda/salda-4.jpg
+Orijinal    : SaldaLake1.jpg (5891x3074)
+Kaynak      : https://commons.wikimedia.org/wiki/File:SaldaLake1.jpg
+Fotoğrafçı  : Ahmet Emre Öz
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Sümela Manastırı  (images/sumela/)
+------------------------------------------------------------
+Dosya       : images/sumela/sumela-1.jpg
+Orijinal    : Sumela Monastery as seen from a distance.jpg (4032x3024)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Sumela_Monastery_as_seen_from_a_distance.jpg
+Fotoğrafçı  : BSRF
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/sumela/sumela-2.jpg
+Orijinal    : Sumela Monastery).jpg (4032x3024)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Sumela_Monastery).jpg
+Fotoğrafçı  : Xayala Mammadli
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/sumela/sumela-3.jpg
+Orijinal    : Monastero di sumela, veduta 05,1.jpg (6720x4480)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Monastero_di_sumela,_veduta_05,1.jpg
+Fotoğrafçı  : Francesco Bini
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/sumela/sumela-4.jpg
+Orijinal    : Monastero di sumela, stanze usate dai monaci 04,2.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Monastero_di_sumela,_stanze_usate_dai_monaci_04,2.jpg
+Fotoğrafçı  : Francesco Bini
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Ayder Yaylası  (images/ayder/)
+------------------------------------------------------------
+Dosya       : images/ayder/ayder-1.jpg
+Orijinal    : Ayder, August 2019 (3).jpg (4032x3024)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ayder,_August_2019_(3).jpg
+Fotoğrafçı  : BSRF
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/ayder/ayder-2.jpg
+Orijinal    : Ayder, August 2019 (2).jpg (4032x3024)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ayder,_August_2019_(2).jpg
+Fotoğrafçı  : BSRF
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/ayder/ayder-3.jpg
+Orijinal    : Ayder dere.jpg (2048x1536)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ayder_dere.jpg
+Fotoğrafçı  : Cobija
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/ayder/ayder-4.jpg
+Orijinal    : Ayder Yaylasi @ Rize-Turkey.JPG (2560x1920)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ayder_Yaylasi_@_Rize-Turkey.JPG
+Fotoğrafçı  : Dr. Zeynel Cebeci
+Lisans      : CC BY-SA 3.0  <http://creativecommons.org/licenses/by-sa/3.0/>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Amasra  (images/amasra/)
+------------------------------------------------------------
+Dosya       : images/amasra/amasra-1.jpg
+Orijinal    : Amasra, Turkey, Castle, view from the island.jpg (4000x3000)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Amasra,_Turkey,_Castle,_view_from_the_island.jpg
+Fotoğrafçı  : Babbsack
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/amasra/amasra-2.jpg
+Orijinal    : Amasra Körfez görünümü.jpg (5936x3339)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Amasra_K%C3%B6rfez_g%C3%B6r%C3%BCn%C3%BCm%C3%BC.jpg
+Fotoğrafçı  : Kesim00
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/amasra/amasra-3.jpg
+Orijinal    : Amasra-26062021.jpg (4032x3024)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Amasra-26062021.jpg
+Fotoğrafçı  : Solmaztopcu
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/amasra/amasra-4.jpg
+Orijinal    : Amasra - panoramio (3).jpg (1920x1080)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Amasra_-_panoramio_(3).jpg
+Fotoğrafçı  : Jorge Franganillo
+Lisans      : CC BY 3.0  <https://creativecommons.org/licenses/by/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Yedigöller  (images/yedigoller/)
+------------------------------------------------------------
+Dosya       : images/yedigoller/yedigoller-1.jpg
+Orijinal    : Yedigöller Yansıma.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Yedig%C3%B6ller_Yans%C4%B1ma.jpg
+Fotoğrafçı  : Hamdigumus
+Lisans      : CC0  <http://creativecommons.org/publicdomain/zero/1.0/deed.en>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/yedigoller/yedigoller-2.jpg
+Orijinal    : Yedigöller Deresi 2.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Yedig%C3%B6ller_Deresi_2.jpg
+Fotoğrafçı  : Hamdigumus
+Lisans      : CC0  <http://creativecommons.org/publicdomain/zero/1.0/deed.en>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/yedigoller/yedigoller-3.jpg
+Orijinal    : Sonbaharda yedigöller 01.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Sonbaharda_yedig%C3%B6ller_01.jpg
+Fotoğrafçı  : Şenay.7867
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/yedigoller/yedigoller-4.jpg
+Orijinal    : Yedigöller Milli Parkı 2022.jpg (5472x3648)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Yedig%C3%B6ller_Milli_Park%C4%B1_2022.jpg
+Fotoğrafçı  : Bora Topraktepe
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Anıtkabir  (images/anitkabir/)
+------------------------------------------------------------
+Dosya       : images/anitkabir/anitkabir-1.jpg
+Orijinal    : Ataturk's Mausoleum (6225341313).jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ataturk%27s_Mausoleum_(6225341313).jpg
+Fotoğrafçı  : William Neuheisel from DC, US
+Lisans      : CC BY 2.0  <https://creativecommons.org/licenses/by/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/anitkabir/anitkabir-2.jpg
+Orijinal    : Anıtkabir gün batımı görüntüsü.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:An%C4%B1tkabir_g%C3%BCn_bat%C4%B1m%C4%B1_g%C3%B6r%C3%BCnt%C3%BCs%C3%BC.jpg
+Fotoğrafçı  : LordReco
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/anitkabir/anitkabir-3.jpg
+Orijinal    : Ceremonial plaza of Anıtkabir.jpg (4032x3024)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ceremonial_plaza_of_An%C4%B1tkabir.jpg
+Fotoğrafçı  : Ayratayrat
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/anitkabir/anitkabir-4.jpg
+Orijinal    : Anıtkabir, Ankara, Turquía, 2024-10-03, DD 25.jpg (7494x4996)
+Kaynak      : https://commons.wikimedia.org/wiki/File:An%C4%B1tkabir,_Ankara,_Turqu%C3%ADa,_2024-10-03,_DD_25.jpg
+Fotoğrafçı  : Diego Delso
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Tuz Gölü  (images/tuzgolu/)
+------------------------------------------------------------
+Dosya       : images/tuzgolu/tuzgolu-1.jpg
+Orijinal    : Tuz Gölü, Lake Tuz, Salt Lake (52397494360).jpg (3761x2365)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Tuz_G%C3%B6l%C3%BC,_Lake_Tuz,_Salt_Lake_(52397494360).jpg
+Fotoğrafçı  : Sonse
+Lisans      : CC BY 2.0  <https://creativecommons.org/licenses/by/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/tuzgolu/tuzgolu-2.jpg
+Orijinal    : Tuz Gölü 2.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Tuz_G%C3%B6l%C3%BC_2.jpg
+Fotoğrafçı  : Wokege
+Lisans      : CC0  <http://creativecommons.org/publicdomain/zero/1.0/deed.en>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/tuzgolu/tuzgolu-3.jpg
+Orijinal    : Sunset Over Lake Tuz - panoramio.jpg (4690x3127)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Sunset_Over_Lake_Tuz_-_panoramio.jpg
+Fotoğrafçı  : Tevfik Teker
+Lisans      : CC BY 3.0  <https://creativecommons.org/licenses/by/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/tuzgolu/tuzgolu-4.jpg
+Orijinal    : Tuz Gölü1.JPG (3872x2592)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Tuz_G%C3%B6l%C3%BC1.JPG
+Fotoğrafçı  : Acar54
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Mevlâna Müzesi  (images/mevlana/)
+------------------------------------------------------------
+Dosya       : images/mevlana/mevlana-1.jpg
+Orijinal    : Mevlana Müzesi 01.jpg (4256x3011)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_01.jpg
+Fotoğrafçı  : Bernard Gagnon
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/mevlana/mevlana-2.jpg
+Orijinal    : Mevlana Museum, Konya 07.jpg (3648x1680)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Mevlana_Museum,_Konya_07.jpg
+Fotoğrafçı  : Murat Özsoy 1958
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/mevlana/mevlana-3.jpg
+Orijinal    : Konya Mevlana Museum 072.jpg (6255x4112)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Konya_Mevlana_Museum_072.jpg
+Fotoğrafçı  : Dosseman
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/mevlana/mevlana-4.jpg
+Orijinal    : Mevlana Museum, Konya 20.jpg (5120x2368)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Mevlana_Museum,_Konya_20.jpg
+Fotoğrafçı  : Murat Özsoy 1958
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Hattuşa Antik Kenti  (images/hattusa/)
+------------------------------------------------------------
+Dosya       : images/hattusa/hattusa-1.jpg
+Orijinal    : Lion Gate, Hattusa 01.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Lion_Gate,_Hattusa_01.jpg
+Fotoğrafçı  : Bernard Gagnon
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/hattusa/hattusa-2.jpg
+Orijinal    : Sphinx Gate, Hattusa 01.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Sphinx_Gate,_Hattusa_01.jpg
+Fotoğrafçı  : Bernard Gagnon
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/hattusa/hattusa-3.jpg
+Orijinal    : Reconstructed City Wall, Hattusa, Boğazkale, Çorum, Turkey 06.jpg (3648x2736)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Reconstructed_City_Wall,_Hattusa,_Bo%C4%9Fazkale,_%C3%87orum,_Turkey_06.jpg
+Fotoğrafçı  : Murat Özsoy 1958
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/hattusa/hattusa-4.jpg
+Orijinal    : Hattusa - Hittite city wall 02.jpg (4667x3147)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Hattusa_-_Hittite_city_wall_02.jpg
+Fotoğrafçı  : Bernard Gagnon
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Ani Harabeleri  (images/ani/)
+------------------------------------------------------------
+Dosya       : images/ani/ani-1.jpg
+Orijinal    : Ruins with Church at Rear - Ani (Ancient Armenian Capital) - Near Kars - Turkey (5812406144).jpg (3456x2304)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Ruins_with_Church_at_Rear_-_Ani_(Ancient_Armenian_Capital)_-_Near_Kars_-_Turkey_(5812406144).jpg
+Fotoğrafçı  : Adam Jones from Kelowna, BC, Canada
+Lisans      : CC BY-SA 2.0  <https://creativecommons.org/licenses/by-sa/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/ani/ani-2.jpg
+Orijinal    : Excavated Ruins of Ancient Houses - Viewed from Minaret of Menucer Camii Mosque - Ani (Ancient Armenian Capital) - Near Kars - Turkey (5811824793).jpg (3456x2304)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Excavated_Ruins_of_Ancient_Houses_-_Viewed_from_Minaret_of_Menucer_Camii_Mosque_-_Ani_(Ancient_Armenian_Capital)_-_Near_Kars_-_Turkey_(5811824793).jpg
+Fotoğrafçı  : Adam Jones from Kelowna, BC, Canada
+Lisans      : CC BY-SA 2.0  <https://creativecommons.org/licenses/by-sa/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/ani/ani-3.jpg
+Orijinal    : Church of the Holy Redeemer - Ani Ruins.jpg (4094x2729)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Redeemer_-_Ani_Ruins.jpg
+Fotoğrafçı  : Panegyrics of Granovetter
+Lisans      : CC BY-SA 2.0  <https://creativecommons.org/licenses/by-sa/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/ani/ani-4.jpg
+Orijinal    : Church of Saint Gregory the Illuminator.jpg (4121x2747)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Church_of_Saint_Gregory_the_Illuminator.jpg
+Fotoğrafçı  : Panegyrics of Granovetter
+Lisans      : CC BY-SA 2.0  <https://creativecommons.org/licenses/by-sa/2.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Akdamar Adası  (images/akdamar/)
+------------------------------------------------------------
+Dosya       : images/akdamar/akdamar-1.jpg
+Orijinal    : 00 3385 Akdamar Island - Lake Van.jpg (3300x2200)
+Kaynak      : https://commons.wikimedia.org/wiki/File:00_3385_Akdamar_Island_-_Lake_Van.jpg
+Fotoğrafçı  : W. Bulach
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/akdamar/akdamar-2.jpg
+Orijinal    : Akdamar church south west.jpg (2560x1920)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Akdamar_church_south_west.jpg
+Fotoğrafçı  : Ginette Mathis
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/akdamar/akdamar-3.jpg
+Orijinal    : 00 0390 Lake Van, church on Akdamar Island.jpg (3751x2500)
+Kaynak      : https://commons.wikimedia.org/wiki/File:00_0390_Lake_Van,_church_on_Akdamar_Island.jpg
+Fotoğrafçı  : W. Bulach
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/akdamar/akdamar-4.jpg
+Orijinal    : Akdamar Church.JPG (2288x1712)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Akdamar_Church.JPG
+Fotoğrafçı  : Lostinafrica at English Wikipedia
+Lisans      : CC BY-SA 3.0  <http://creativecommons.org/licenses/by-sa/3.0/>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Balıklıgöl  (images/balikligol/)
+------------------------------------------------------------
+Dosya       : images/balikligol/balikligol-1.jpg
+Orijinal    : Balıklıgöl, Urfa 2015.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Bal%C4%B1kl%C4%B1g%C3%B6l,_Urfa_2015.jpg
+Fotoğrafçı  : Hamdigumus
+Lisans      : CC0  <http://creativecommons.org/publicdomain/zero/1.0/deed.en>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/balikligol/balikligol-2.jpg
+Orijinal    : Balıklıgöl, Urfa 2015-20.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Bal%C4%B1kl%C4%B1g%C3%B6l,_Urfa_2015-20.jpg
+Fotoğrafçı  : Hamdigumus
+Lisans      : CC0  <http://creativecommons.org/publicdomain/zero/1.0/deed.en>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/balikligol/balikligol-3.jpg
+Orijinal    : Balıklıgöl, Urfa 2015-14.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Bal%C4%B1kl%C4%B1g%C3%B6l,_Urfa_2015-14.jpg
+Fotoğrafçı  : Hamdigumus
+Lisans      : CC0  <http://creativecommons.org/publicdomain/zero/1.0/deed.en>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/balikligol/balikligol-4.jpg
+Orijinal    : Balıklıgöl, Urfa 2015-16.jpg (5184x3456)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Bal%C4%B1kl%C4%B1g%C3%B6l,_Urfa_2015-16.jpg
+Fotoğrafçı  : Hamdigumus
+Lisans      : CC0  <http://creativecommons.org/publicdomain/zero/1.0/deed.en>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+
+------------------------------------------------------------
+Zeugma Mozaik Müzesi  (images/zeugma/)
+------------------------------------------------------------
+Dosya       : images/zeugma/zeugma-1.jpg
+Orijinal    : The Oceanus and Tethys Mosaic.jpg (5061x3374)
+Kaynak      : https://commons.wikimedia.org/wiki/File:The_Oceanus_and_Tethys_Mosaic.jpg
+Fotoğrafçı  : Bernard Gagnon
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/zeugma/zeugma-2.jpg
+Orijinal    : Gaziantep Zeugma Museum Dionysos Triumf mosaic 1921.jpg (4256x2832)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Gaziantep_Zeugma_Museum_Dionysos_Triumf_mosaic_1921.jpg
+Fotoğrafçı  : Dosseman
+Lisans      : Public domain
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/zeugma/zeugma-3.jpg
+Orijinal    : Zeugma museum.jpg (3264x2448)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Zeugma_museum.jpg
+Fotoğrafçı  : atomsaskal
+Lisans      : CC BY-SA 3.0  <https://creativecommons.org/licenses/by-sa/3.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
+
+Dosya       : images/zeugma/zeugma-4.jpg
+Orijinal    : Gaziantep Zeugma Museum Oceanus and Thetys mosaic Maybe Pan in 2011 1861b.jpg (4256x2832)
+Kaynak      : https://commons.wikimedia.org/wiki/File:Gaziantep_Zeugma_Museum_Oceanus_and_Thetys_mosaic_Maybe_Pan_in_2011_1861b.jpg
+Fotoğrafçı  : Dosseman
+Lisans      : CC BY-SA 4.0  <https://creativecommons.org/licenses/by-sa/4.0>
+Yapay zekâ  : Hayır (gerçek fotoğraf)
